@@ -276,6 +276,36 @@
             "description": "【시루베】아리무라 마오의 특훈 단계 {threshold} 달성"
         },
         {
+            "id": "achieve-i_card-amao-3-023-01",
+            "name": "噛み合わないプライド",
+            "description": "【アンバランス】有村 麻央のプロデュースで最終試験に合格"
+        },
+        {
+            "id": "achieve-i_card-amao-3-023-02",
+            "name": "アンバランス",
+            "description": "【アンバランス】有村 麻央の特訓段階を{threshold}にする"
+        },
+        {
+            "id": "achieve-i_card-amao-3-023-03",
+            "name": "輝きたい場所はここにある",
+            "description": "【アンバランス】有村 麻央のプロデュースで評価A+以上を{threshold}回獲得"
+        },
+        {
+            "id": "achieve-i_card-amao-3-023-04",
+            "name": "アンバランス +",
+            "description": "【アンバランス】有村 麻央の特訓段階を{threshold}にする"
+        },
+        {
+            "id": "achieve-i_card-amao-3-023-05",
+            "name": "アンバランス ++",
+            "description": "【アンバランス】有村 麻央の特訓段階を{threshold}にする"
+        },
+        {
+            "id": "achieve-i_card-amao-3-023-06",
+            "name": "アンバランス +++",
+            "description": "【アンバランス】有村 麻央の特訓段階を{threshold}にする"
+        },
+        {
             "id": "achieve-i_card-atbm-2-000-01",
             "name": "자전일섬",
             "description": "【초지일관】아마야 츠바메의 프로듀스로 최종 시험에 합격"
@@ -424,6 +454,36 @@
             "id": "achieve-i_card-atbm-3-018-06",
             "name": "크라이아이+++",
             "description": "【크라이아이】아마야 츠바메의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-atbm-3-020-01",
+            "name": "噛み合わない理屈",
+            "description": "【アンバランス】雨夜 燕のプロデュースで最終試験に合格"
+        },
+        {
+            "id": "achieve-i_card-atbm-3-020-02",
+            "name": "アンバランス",
+            "description": "【アンバランス】雨夜 燕の特訓段階を{threshold}にする"
+        },
+        {
+            "id": "achieve-i_card-atbm-3-020-03",
+            "name": "私たちふたりなら",
+            "description": "【アンバランス】雨夜 燕のプロデュースで評価A+以上を{threshold}回獲得"
+        },
+        {
+            "id": "achieve-i_card-atbm-3-020-04",
+            "name": "アンバランス +",
+            "description": "【アンバランス】雨夜 燕の特訓段階を{threshold}にする"
+        },
+        {
+            "id": "achieve-i_card-atbm-3-020-05",
+            "name": "アンバランス ++",
+            "description": "【アンバランス】雨夜 燕の特訓段階を{threshold}にする"
+        },
+        {
+            "id": "achieve-i_card-atbm-3-020-06",
+            "name": "アンバランス +++",
+            "description": "【アンバランス】雨夜 燕の特訓段階を{threshold}にする"
         },
         {
             "id": "achieve-i_card-fktn-2-000-04",
@@ -697,63 +757,63 @@
         },
         {
             "id": "achieve-i_card-hkne-2-000-01",
-            "name": "忠義を胸に",
-            "description": "【憧れを抱いて一歩ずつ】氷渡 香名江のプロデュースで最終試験に合格"
+            "name": "충의를 가슴에",
+            "description": "【동경을 품고 한 걸음씩】히와타리 카나에의 프로듀스에서 최종시험에 합격"
         },
         {
             "id": "achieve-i_card-hkne-2-000-02",
-            "name": "憧れを抱いて一歩ずつ",
-            "description": "【憧れを抱いて一歩ずつ】氷渡 香名江の特訓段階を{threshold}にする"
+            "name": "동경을 품고 한 걸음씩",
+            "description": "【동경을 품고 한 걸음씩】히와타리 카나에의 특훈단계를 {threshold}로 만든다"
         },
         {
             "id": "achieve-i_card-hkne-2-000-03",
-            "name": "いつの日か、同じ景色を",
-            "description": "【憧れを抱いて一歩ずつ】氷渡 香名江のプロデュースで評価A+以上を{threshold}回獲得"
+            "name": "언젠가, 같은 풍경을",
+            "description": "【동경을 품고 한 걸음씩】히와타리 카나에의 프로듀스에서 평가 A+이상을\n{threshold}회 획득"
         },
         {
             "id": "achieve-i_card-hkne-2-000-04",
-            "name": "憧れを抱いて一歩ずつ +",
-            "description": "【憧れを抱いて一歩ずつ】氷渡 香名江の特訓段階を{threshold}にする"
+            "name": "동경을 품고 한 걸음씩 +",
+            "description": "【동경을 품고 한 걸음씩】히와타리 카나에의 특훈단계를 {threshold}로 만든다"
         },
         {
             "id": "achieve-i_card-hkne-2-000-05",
-            "name": "憧れを抱いて一歩ずつ ++",
-            "description": "【憧れを抱いて一歩ずつ】氷渡 香名江の特訓段階を{threshold}にする"
+            "name": "동경을 품고 한 걸음씩 ++",
+            "description": "【동경을 품고 한 걸음씩】히와타리 카나에의 특훈단계를 {threshold}로 만든다"
         },
         {
             "id": "achieve-i_card-hkne-2-000-06",
-            "name": "憧れを抱いて一歩ずつ +++",
-            "description": "【憧れを抱いて一歩ずつ】氷渡 香名江の特訓段階を{threshold}にする"
+            "name": "동경을 품고 한 걸음씩 +++",
+            "description": "【동경을 품고 한 걸음씩】히와타리 카나에의 특훈단계를 {threshold}로 만든다"
         },
         {
             "id": "achieve-i_card-hkne-3-000-01",
-            "name": "柔らかな光の中で",
-            "description": "【メタモルフォーゼ】氷渡 香名江のプロデュースで最終試験に合格"
+            "name": "부드러운 빛 속에서",
+            "description": "【메타모르포제】히와타리 카나에의 프로듀스에서 최종시험에 합격"
         },
         {
             "id": "achieve-i_card-hkne-3-000-02",
-            "name": "メタモルフォーゼ",
-            "description": "【メタモルフォーゼ】氷渡 香名江の特訓段階を{threshold}にする"
+            "name": "메타모르포제",
+            "description": "【메타모르포제】히와타리 카나에의 특훈단계를 {threshold}로 만든다"
         },
         {
             "id": "achieve-i_card-hkne-3-000-03",
-            "name": "アイドルとしての新しい私",
+            "name": "아이돌로서의 새로운 나",
             "description": "【メタモルフォーゼ】氷渡 香名江のプロデュースで評価A+以上を{threshold}回獲得"
         },
         {
             "id": "achieve-i_card-hkne-3-000-04",
-            "name": "メタモルフォーゼ +",
-            "description": "【メタモルフォーゼ】氷渡 香名江の特訓段階を{threshold}にする"
+            "name": "메타모르포제 +",
+            "description": "【메타모르포제】히와타리 카나에의 특훈단계를 {threshold}로 만든다"
         },
         {
             "id": "achieve-i_card-hkne-3-000-05",
-            "name": "メタモルフォーゼ ++",
-            "description": "【メタモルフォーゼ】氷渡 香名江の特訓段階を{threshold}にする"
+            "name": "메타모르포제 ++",
+            "description": "【메타모르포제】히와타리 카나에의 특훈단계를 {threshold}로 만든다"
         },
         {
             "id": "achieve-i_card-hkne-3-000-06",
-            "name": "メタモルフォーゼ +++",
-            "description": "【メタモルフォーゼ】氷渡 香名江の特訓段階を{threshold}にする"
+            "name": "메타모르포제 +++",
+            "description": "【메타모르포제】히와타리 카나에의 특훈단계를 {threshold}로 만든다"
         },
         {
             "id": "achieve-i_card-hmsz-2-000-01",
@@ -3863,7 +3923,7 @@
         {
             "id": "achieve-m_hkne-001",
             "name": "마스터 업적",
-            "description": "氷渡 香名江のアチーブメントの★を{threshold}個獲得"
+            "description": "히와타리 카나에의 업적의 ★을{threshold}개 획득"
         },
         {
             "id": "achieve-m_hmsz-001",
