@@ -1054,6 +1054,10 @@
             "description": ""
         },
         {
+            "id": "cd_exchange_have_item-exchange-event-quiz-001-01-c",
+            "description": ""
+        },
+        {
             "id": "cd_exchange_have_support_ticket",
             "description": ""
         },
@@ -1211,7 +1215,7 @@
         },
         {
             "id": "cd_gasha_have_ticket_item-gashaticket-selectloginbonus-26-1116-1",
-            "description": "選べるログボ：SSRPアイドル2人確定"
+            "description": "선택형 로그인 보너스: SSR P아이돌 2명 확정"
         },
         {
             "id": "cd_gasha_have_ticket_item-gashaticket-selectloginbonus-26-1116-2",
@@ -2235,6 +2239,10 @@
         },
         {
             "id": "cd_login_bonus_wednesday-26-1202",
+            "description": ""
+        },
+        {
+            "id": "cd_login_bonus_wednesday-26-1209",
             "description": ""
         },
         {
@@ -4279,6 +4287,82 @@
         },
         {
             "id": "cd_research-event-010-exchange_item-support_card_enhance_point",
+            "description": ""
+        },
+        {
+            "id": "cd_research-event-011-exchange_item-limitovermaterial-2",
+            "description": ""
+        },
+        {
+            "id": "cd_research-event-011-exchange_item-limitovermaterial-2-a-1",
+            "description": ""
+        },
+        {
+            "id": "cd_research-event-011-exchange_item-limitovermaterial-2-a-2",
+            "description": ""
+        },
+        {
+            "id": "cd_research-event-011-exchange_item-limitovermaterial-2-a-3",
+            "description": ""
+        },
+        {
+            "id": "cd_research-event-011-exchange_item-limitovermaterial-2-b-1",
+            "description": ""
+        },
+        {
+            "id": "cd_research-event-011-exchange_item-limitovermaterial-2-b-2",
+            "description": ""
+        },
+        {
+            "id": "cd_research-event-011-exchange_item-limitovermaterial-2-b-3",
+            "description": ""
+        },
+        {
+            "id": "cd_research-event-011-exchange_item-limitovermaterial-2-c-1",
+            "description": ""
+        },
+        {
+            "id": "cd_research-event-011-exchange_item-limitovermaterial-2-c-2",
+            "description": ""
+        },
+        {
+            "id": "cd_research-event-011-exchange_item-limitovermaterial-2-c-3",
+            "description": ""
+        },
+        {
+            "id": "cd_research-event-011-exchange_item-limitovermaterial-3",
+            "description": ""
+        },
+        {
+            "id": "cd_research-event-011-exchange_item-medal-event-all-001",
+            "description": ""
+        },
+        {
+            "id": "cd_research-event-011-exchange_item-memory_exchange-class1",
+            "description": ""
+        },
+        {
+            "id": "cd_research-event-011-exchange_item-memory_exchange-class2",
+            "description": ""
+        },
+        {
+            "id": "cd_research-event-011-exchange_item-memory_exchange-class3",
+            "description": ""
+        },
+        {
+            "id": "cd_research-event-011-exchange_item-money",
+            "description": ""
+        },
+        {
+            "id": "cd_research-event-011-exchange_item-produce_continue-1",
+            "description": ""
+        },
+        {
+            "id": "cd_research-event-011-exchange_item-research-event-011",
+            "description": ""
+        },
+        {
+            "id": "cd_research-event-011-exchange_item-support_card_enhance_point",
             "description": ""
         },
         {
@@ -6510,6 +6594,10 @@
             "description": ""
         },
         {
+            "id": "cd_time_26_1208-1100",
+            "description": ""
+        },
+        {
             "id": "cd_time_26_1224_0000",
             "description": ""
         },
@@ -6767,6 +6855,10 @@
         },
         {
             "id": "cd_time-view_open-i_card-hrnm-3-018",
+            "description": ""
+        },
+        {
+            "id": "cd_time-view_open-i_card-hrnm-3-019",
             "description": ""
         },
         {
@@ -7087,6 +7179,10 @@
         },
         {
             "id": "cd_time-view_open-i_card-ttmr-3-018",
+            "description": ""
+        },
+        {
+            "id": "cd_time-view_open-i_card-ttmr-3-019",
             "description": ""
         },
         {
@@ -7456,6 +7552,14 @@
         {
             "id": "cd_tower_open_fktn_stage16",
             "description": "후지타 코토네의 클리어 조건의 ★를 40개 획득"
+        },
+        {
+            "id": "cd_tower_open_hkne",
+            "description": "True End\n달성시 해금"
+        },
+        {
+            "id": "cd_tower_open_hkne_stage16",
+            "description": "히도 카나에의 클리어 조건의 ★를 40개 획득"
         },
         {
             "id": "cd_tower_open_hmsz",
@@ -9635,7 +9739,7 @@
         },
         {
             "id": "cd-dearness_level-hkne-01",
-            "description": "氷渡 香名江の親愛度Lvを1にする"
+            "description": "히와타리 카나에의 친애도 Lv 1 도달"
         },
         {
             "id": "cd-dearness_level-hkne-01-03",
@@ -9643,7 +9747,7 @@
         },
         {
             "id": "cd-dearness_level-hkne-02",
-            "description": "氷渡 香名江の親愛度Lvを2にする"
+            "description": "히와타리 카나에의 친애도 Lv 2 도달"
         },
         {
             "id": "cd-dearness_level-hkne-02-03",
@@ -9655,7 +9759,7 @@
         },
         {
             "id": "cd-dearness_level-hkne-03",
-            "description": "氷渡 香名江の親愛度Lvを3にする"
+            "description": "히와타리 카나에의 친애도 Lv 3 도달"
         },
         {
             "id": "cd-dearness_level-hkne-03-04",
@@ -9671,7 +9775,7 @@
         },
         {
             "id": "cd-dearness_level-hkne-04",
-            "description": "氷渡 香名江の親愛度Lvを4にする"
+            "description": "히와타리 카나에의 친애도 Lv 4 도달"
         },
         {
             "id": "cd-dearness_level-hkne-04-05",
@@ -9683,7 +9787,7 @@
         },
         {
             "id": "cd-dearness_level-hkne-05",
-            "description": "氷渡 香名江の親愛度Lvを5にする"
+            "description": "히와타리 카나에의 친애도 Lv 5 도달"
         },
         {
             "id": "cd-dearness_level-hkne-05-06",
@@ -9695,7 +9799,7 @@
         },
         {
             "id": "cd-dearness_level-hkne-06",
-            "description": "氷渡 香名江の親愛度Lvを6にする"
+            "description": "히와타리 카나에의 친애도 Lv 6 도달"
         },
         {
             "id": "cd-dearness_level-hkne-06-08",
@@ -9707,7 +9811,7 @@
         },
         {
             "id": "cd-dearness_level-hkne-07",
-            "description": "氷渡 香名江の親愛度Lvを7にする"
+            "description": "히와타리 카나에의 친애도 Lv 7 도달"
         },
         {
             "id": "cd-dearness_level-hkne-07-09",
@@ -9715,15 +9819,15 @@
         },
         {
             "id": "cd-dearness_level-hkne-08",
-            "description": "氷渡 香名江の親愛度Lvを8にする"
+            "description": "히와타리 카나에의 친애도 Lv 8 도달"
         },
         {
             "id": "cd-dearness_level-hkne-09",
-            "description": "氷渡 香名江の親愛度Lvを9にする"
+            "description": "히와타리 카나에의 친애도 Lv 9 도달"
         },
         {
             "id": "cd-dearness_level-hkne-10",
-            "description": "氷渡 香名江の親愛度Lvを10にする"
+            "description": "히와타리 카나에의 친애도 Lv 10 도달"
         },
         {
             "id": "cd-dearness_level-hmsz-01",
@@ -18170,6 +18274,14 @@
             "description": ""
         },
         {
+            "id": "cd-release-music-inst-all-015",
+            "description": ""
+        },
+        {
+            "id": "cd-release-music-inst-all-015",
+            "description": ""
+        },
+        {
             "id": "cd-release-music-inst-all-016",
             "description": ""
         },
@@ -20895,6 +21007,10 @@
         },
         {
             "id": "cd-view-comic_0028",
+            "description": ""
+        },
+        {
+            "id": "cd-view-comic_0029",
             "description": ""
         },
         {
