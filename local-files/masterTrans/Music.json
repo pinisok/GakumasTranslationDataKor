@@ -3006,6 +3006,22 @@
             "arranger": "Shogo Nomura(Bandai Namco Studios Inc.)"
         },
         {
+            "id": "music-char-hmsz-006",
+            "title": "바다 소리 럴러바이",
+            "displayTitle": "바다 소리 럴러바이",
+            "lyrics": "nakotanmaru",
+            "composer": "PIKASONIC",
+            "arranger": "PIKASONIC"
+        },
+        {
+            "id": "music-char-hmsz-006-inst",
+            "title": "바다 소리 럴러바이 [Instrumental]",
+            "displayTitle": "바다 소리 럴러바이 [Instrumental]",
+            "lyrics": "nakotanmaru",
+            "composer": "PIKASONIC",
+            "arranger": "PIKASONIC"
+        },
+        {
             "id": "music-char-hrnm-001",
             "title": "clumsy trick",
             "displayTitle": "",
