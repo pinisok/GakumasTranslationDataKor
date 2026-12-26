@@ -75,15 +75,15 @@
         },
         {
             "id": "high_score_event.top.adv.title_label",
-            "description": "아이돌 강화의 달\\n~별들의 반짝임~"
+            "description": "아이돌 강화월간\\n~별들의 반짝임~"
         },
         {
             "id": "home.gasha.continuous_share.share_text",
-            "description": "＼ H.I.F 개막 기념 무제한 가챠 개최 중 ／\n\n「계속」이 계속되는 한, 무료로 가챠 무제한!\n가챠는 SSR 1장 이상 확정!\n\n#学マス引き放題ガシャ #祝学マス2周年"
+            "description": "＼ TVCM放映記念引き放題ガシャ開催中 ／\n\n「継続」が続く限り、無料でガシャ引き放題!\nガシャはSSR2枚以上確定!\n\n#学マス #年末は正月はそうだ引き放題"
         },
         {
             "id": "home.gasha.continuous_share.title",
-            "description": "H.I.F 개막 기념 무제한 가챠 결과"
+            "description": "TVCM 방영 기념 무제한 가챠 결과"
         },
         {
             "id": "home.gasha.detail.bonus_reward.idol_card.prefix",
@@ -191,7 +191,7 @@
         },
         {
             "id": "produce_prepare.top.event_icon.high_score_rush.title",
-            "description": "주오 쿠니오의 아이돌 강화의 달"
+            "description": "주오 쿠니오의 아이돌 강화월간"
         },
         {
             "id": "produce_prepare.top.event_icon.research.description",
@@ -231,7 +231,7 @@
         },
         {
             "id": "produce.high_score_rush.gold.description",
-            "description": "「주오 쿠니오의 아이돌 강화의 달·개」에서 획득 할 수 있는 아이템. 이벤트 가챠에서 사용할 수 있습니다."
+            "description": "「주오 쿠니오의 아이돌 강화 월간~별들의 반짝임~」에서 획득 할 수 있는 아이템. 이벤트 가챠에서 사용할 수 있습니다."
         },
         {
             "id": "produce.interval.reroll_sheet.description",

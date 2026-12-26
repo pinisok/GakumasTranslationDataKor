@@ -741,7 +741,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "でスキルカードを"
+                    "text": "로 스킬 카드를 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceDescription",
@@ -765,7 +765,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "時、"
+                    "text": "할 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -846,7 +846,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "を1枚引いた時、"
+                    "text": "를 1장 뽑았을 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -19779,6 +19779,63 @@
             ]
         },
         {
+            "id": "e_trigger-exam_card_play-p_card_search-playing-p_card-01-ido-3_340-0_1",
+            "produceDescriptions": [
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_Unknown",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "p_card-01-ido-3_340",
+                    "text": "皆さんを夢中に（輝）"
+                },
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_PlainText",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_Unknown",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "",
+                    "text": "사용 시, "
+                }
+            ],
+            "playProduceDescriptions": [
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_PlainText",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_Unknown",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "",
+                    "text": "일 때, 사용 가능"
+                }
+            ],
+            "playEffectProduceDescriptions": [
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_PlainText",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_Unknown",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "",
+                    "text": "일 때, "
+                }
+            ]
+        },
+        {
             "id": "e_trigger-exam_card_play-p_card_search-playing-p_card-01-men-2_034-0_1",
             "produceDescriptions": [
                 {
@@ -29121,7 +29178,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -29133,7 +29190,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "を1回使用するごとに、"
+                    "text": "를 1회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -29190,7 +29247,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "を10回使用するごとに、"
+                    "text": "를 10회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -29247,7 +29304,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "を10回使用するごとに、"
+                    "text": "를 10회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -30054,7 +30111,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -30095,6 +30152,111 @@
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
                     "text": "일 때, "
+                }
+            ]
+        },
+        {
+            "id": "e_trigger-exam_play_count_interval-2-parameter_buff-p_card_search-target-effect_group-visible-exam_parameter_buff-000",
+            "produceDescriptions": [
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_ExamParameterBuff",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "Label_ExamParameterBuff",
+                    "text": "호조"
+                },
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_PlainText",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_Unknown",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "",
+                    "text": "상태일 때, "
+                },
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_ExamParameterBuff",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "Label_ExamParameterBuff",
+                    "text": "호조"
+                },
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_PlainText",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_Unknown",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "",
+                    "text": "스킬 카드를 2번 사용할 때 마다, "
+                }
+            ],
+            "playProduceDescriptions": [
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_ExamParameterBuff",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "Label_ExamParameterBuff",
+                    "text": "호조"
+                },
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_PlainText",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_Unknown",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "",
+                    "text": "일 때, 사용 가능"
+                }
+            ],
+            "playEffectProduceDescriptions": [
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_ExamParameterBuff",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "Label_ExamParameterBuff",
+                    "text": "호조"
+                },
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_PlainText",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_Unknown",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "",
+                    "text": "상태일 때, "
                 }
             ]
         },
@@ -30888,7 +31050,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -31254,7 +31416,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -31566,7 +31728,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -31578,7 +31740,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "を5回使用するごとに、"
+                    "text": "를 5회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -31623,7 +31785,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -31635,7 +31797,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "を8回使用するごとに、"
+                    "text": "를 8회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -32946,7 +33108,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードコストで体力減少時、未定義のパターン(Type: ParameterBuff, CheckType: , Value: 3)の場合、"
+                    "text": "스킬 카드 비용으로 체력 감소 시, 미정의 패턴(Type: ParameterBuff, CheckType: , Value: 3)일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -32960,7 +33122,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ParameterBuff, CheckType: , Value: 3)の場合、使用可"
+                    "text": "미정의 패턴(Type: ParameterBuff, CheckType: , Value: 3)일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -32974,7 +33136,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ParameterBuff, CheckType: , Value: 3)の場合、"
+                    "text": "미정의 패턴(Type: ParameterBuff, CheckType: , Value: 3)일 때, "
                 }
             ]
         },
@@ -46370,7 +46532,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "で特定のスキルカードを"
+                    "text": "로 특정 스킬 카드 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -46394,7 +46556,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "、またはスキルカードをランダム"
+                    "text": " 또는 스킬 카드 랜덤 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -48523,6 +48685,99 @@
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
                     "text": "가 <nobr>30 이상</nobr>일 때, "
+                }
+            ]
+        },
+        {
+            "id": "e_trigger-exam_turn_interval-2-card_play_aggressive_up-12",
+            "produceDescriptions": [
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_PlainText",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_Unknown",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "",
+                    "text": "2턴마다, "
+                },
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_ExamCardPlayAggressive",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "Label_ExamCardPlayAggressive_Produce",
+                    "text": "의욕"
+                },
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_PlainText",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_Unknown",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "",
+                    "text": "이 <nobr>12 이상</nobr>일 때, "
+                }
+            ],
+            "playProduceDescriptions": [
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_ExamCardPlayAggressive",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "Label_ExamCardPlayAggressive_Produce",
+                    "text": "의욕"
+                },
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_PlainText",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_Unknown",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "",
+                    "text": "이 <nobr>12 이상</nobr>일 때, 사용 가능"
+                }
+            ],
+            "playEffectProduceDescriptions": [
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_ExamCardPlayAggressive",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "Label_ExamCardPlayAggressive_Produce",
+                    "text": "의욕"
+                },
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_PlainText",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_Unknown",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "",
+                    "text": "이 <nobr>12 이상</nobr>일 때, "
                 }
             ]
         },
@@ -54826,6 +55081,87 @@
             ]
         },
         {
+            "id": "e_trigger-none-parameter_buff_up-10",
+            "produceDescriptions": [
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_ExamParameterBuff",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "Label_ExamParameterBuff",
+                    "text": "호조"
+                },
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_PlainText",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_Unknown",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "",
+                    "text": "가 <nobr>10턴 이상</nobr>일 때, "
+                }
+            ],
+            "playProduceDescriptions": [
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_ExamParameterBuff",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "Label_ExamParameterBuff",
+                    "text": "호조"
+                },
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_PlainText",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_Unknown",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "",
+                    "text": "가 <nobr>10턴 이상</nobr>일 때, 사용 가능"
+                }
+            ],
+            "playEffectProduceDescriptions": [
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_ExamParameterBuff",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "Label_ExamParameterBuff",
+                    "text": "호조"
+                },
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_PlainText",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_Unknown",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "",
+                    "text": "가 <nobr>10턴 이상</nobr>일 때, "
+                }
+            ]
+        },
+        {
             "id": "e_trigger-none-parameter_buff_up-12",
             "produceDescriptions": [
                 {
@@ -54984,6 +55320,87 @@
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
                     "text": "가 <nobr>2턴 이상</nobr>일 때, "
+                }
+            ]
+        },
+        {
+            "id": "e_trigger-none-parameter_buff_up-20",
+            "produceDescriptions": [
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_ExamParameterBuff",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "Label_ExamParameterBuff",
+                    "text": "호조"
+                },
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_PlainText",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_Unknown",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "",
+                    "text": "が<nobr>20ターン以上</nobr>の場合、"
+                }
+            ],
+            "playProduceDescriptions": [
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_ExamParameterBuff",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "Label_ExamParameterBuff",
+                    "text": "호조"
+                },
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_PlainText",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_Unknown",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "",
+                    "text": "が<nobr>20ターン以上</nobr>の場合、使用可"
+                }
+            ],
+            "playEffectProduceDescriptions": [
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_ExamParameterBuff",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "Label_ExamParameterBuff",
+                    "text": "호조"
+                },
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_PlainText",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_Unknown",
+                    "produceCardGrowEffectType": "ProduceCardGrowEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
+                    "targetId": "",
+                    "text": "が<nobr>20ターン以上</nobr>の場合、"
                 }
             ]
         },
@@ -56287,7 +56704,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ボーカルターンに獲得したスコアが<nobr>400以上</nobr>の場合、"
+                    "text": "턴 종료 시, 보컬 턴에 획득한 스코어가 <nobr>400 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -56301,7 +56718,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ボーカルターンに獲得したスコアが<nobr>400以上</nobr>の場合、使用可"
+                    "text": "보컬 턴에 획득한 스코어가 <nobr>400 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -56315,7 +56732,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ボーカルターンに獲得したスコアが<nobr>400以上</nobr>の場合、"
+                    "text": "보컬 턴에 획득한 스코어가 <nobr>400 이상</nobr>일 때, "
                 }
             ]
         },
@@ -56332,7 +56749,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ボーカルターンに獲得したスコアが<nobr>4000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 보컬 턴에 획득한 스코어가 <nobr>4000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -56346,7 +56763,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ボーカルターンに獲得したスコアが<nobr>4000以上</nobr>の場合、使用可"
+                    "text": "보컬 턴에 획득한 스코어가 <nobr>4000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -56360,7 +56777,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ボーカルターンに獲得したスコアが<nobr>4000以上</nobr>の場合、"
+                    "text": "보컬 턴에 획득한 스코어가 <nobr>4000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -56377,7 +56794,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ボーカルターンに獲得したスコアが<nobr>19000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 보컬 턴에 획득한 스코어가 <nobr>19000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -56391,7 +56808,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ボーカルターンに獲得したスコアが<nobr>19000以上</nobr>の場合、使用可"
+                    "text": "보컬 턴에 획득한 스코어가 <nobr>19000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -56405,7 +56822,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ボーカルターンに獲得したスコアが<nobr>19000以上</nobr>の場合、"
+                    "text": "보컬 턴에 획득한 스코어가 <nobr>19000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -56422,7 +56839,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ボーカルターンに獲得したスコアが<nobr>85000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 보컬 턴에 획득한 스코어가 <nobr>85000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -56436,7 +56853,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ボーカルターンに獲得したスコアが<nobr>85000以上</nobr>の場合、使用可"
+                    "text": "보컬 턴에 획득한 스코어가 <nobr>85000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -56450,7 +56867,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ボーカルターンに獲得したスコアが<nobr>85000以上</nobr>の場合、"
+                    "text": "보컬 턴에 획득한 스코어가 <nobr>85000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -56467,7 +56884,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ボーカルターンに獲得したスコアが<nobr>211000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 보컬 턴에 획득한 스코어가 <nobr>211000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -56481,7 +56898,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ボーカルターンに獲得したスコアが<nobr>211000以上</nobr>の場合、使用可"
+                    "text": "보컬 턴에 획득한 스코어가 <nobr>211000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -56495,7 +56912,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ボーカルターンに獲得したスコアが<nobr>211000以上</nobr>の場合、"
+                    "text": "보컬 턴에 획득한 스코어가 <nobr>211000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -56512,7 +56929,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ボーカルターンに獲得したスコアが<nobr>2876000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 보컬 턴에 획득한 스코어가 <nobr>2876000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -56526,7 +56943,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ボーカルターンに獲得したスコアが<nobr>2876000以上</nobr>の場合、使用可"
+                    "text": "보컬 턴에 획득한 스코어가 <nobr>2876000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -56540,7 +56957,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ボーカルターンに獲得したスコアが<nobr>2876000以上</nobr>の場合、"
+                    "text": "보컬 턴에 획득한 스코어가 <nobr>2876000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -56557,7 +56974,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ボーカルターンに獲得したスコアが<nobr>13470000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 보컬 턴에 획득한 스코어가 <nobr>13470000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -56571,7 +56988,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ボーカルターンに獲得したスコアが<nobr>13470000以上</nobr>の場合、使用可"
+                    "text": "보컬 턴에 획득한 스코어가 <nobr>13470000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -56585,7 +57002,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ボーカルターンに獲得したスコアが<nobr>13470000以上</nobr>の場合、"
+                    "text": "보컬 턴에 획득한 스코어가 <nobr>13470000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -56602,7 +57019,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ボーカルターンに獲得したスコアが<nobr>84645000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 보컬 턴에 획득한 스코어가 <nobr>84645000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -56616,7 +57033,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ボーカルターンに獲得したスコアが<nobr>84645000以上</nobr>の場合、使用可"
+                    "text": "보컬 턴에 획득한 스코어가 <nobr>84645000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -56630,7 +57047,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ボーカルターンに獲得したスコアが<nobr>84645000以上</nobr>の場合、"
+                    "text": "보컬 턴에 획득한 스코어가 <nobr>84645000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -56647,7 +57064,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ボーカルターンに獲得したスコアが<nobr>125485000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 보컬 턴에 획득한 스코어가 <nobr>125485000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -56661,7 +57078,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ボーカルターンに獲得したスコアが<nobr>125485000以上</nobr>の場合、使用可"
+                    "text": "보컬 턴에 획득한 스코어가 <nobr>125485000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -56675,7 +57092,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ボーカルターンに獲得したスコアが<nobr>125485000以上</nobr>の場合、"
+                    "text": "보컬 턴에 획득한 스코어가 <nobr>125485000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -56692,7 +57109,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ダンスターンに獲得したスコアが<nobr>400以上</nobr>の場合、"
+                    "text": "턴 종료 시, 댄스 턴에 획득한 스코어가 <nobr>400 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -56706,7 +57123,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ダンスターンに獲得したスコアが<nobr>400以上</nobr>の場合、使用可"
+                    "text": "댄스 턴에 획득한 스코어가 <nobr>400 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -56720,7 +57137,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ダンスターンに獲得したスコアが<nobr>400以上</nobr>の場合、"
+                    "text": "댄스 턴에 획득한 스코어가 <nobr>400 이상</nobr>일 때, "
                 }
             ]
         },
@@ -56737,7 +57154,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ダンスターンに獲得したスコアが<nobr>4000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 댄스 턴에 획득한 스코어가 <nobr>4000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -56751,7 +57168,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ダンスターンに獲得したスコアが<nobr>4000以上</nobr>の場合、使用可"
+                    "text": "댄스 턴에 획득한 스코어가 <nobr>4000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -56765,7 +57182,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ダンスターンに獲得したスコアが<nobr>4000以上</nobr>の場合、"
+                    "text": "댄스 턴에 획득한 스코어가 <nobr>4000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -56782,7 +57199,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ダンスターンに獲得したスコアが<nobr>19000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 댄스 턴에 획득한 스코어가 <nobr>19000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -56796,7 +57213,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ダンスターンに獲得したスコアが<nobr>19000以上</nobr>の場合、使用可"
+                    "text": "댄스 턴에 획득한 스코어가 <nobr>19000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -56810,7 +57227,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ダンスターンに獲得したスコアが<nobr>19000以上</nobr>の場合、"
+                    "text": "댄스 턴에 획득한 스코어가 <nobr>19000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -56827,7 +57244,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ダンスターンに獲得したスコアが<nobr>85000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 댄스 턴에 획득한 스코어가 <nobr>85000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -56841,7 +57258,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ダンスターンに獲得したスコアが<nobr>85000以上</nobr>の場合、使用可"
+                    "text": "댄스 턴에 획득한 스코어가 <nobr>85000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -56855,7 +57272,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ダンスターンに獲得したスコアが<nobr>85000以上</nobr>の場合、"
+                    "text": "댄스 턴에 획득한 스코어가 <nobr>85000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -56872,7 +57289,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ダンスターンに獲得したスコアが<nobr>211000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 댄스 턴에 획득한 스코어가 <nobr>211000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -56886,7 +57303,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ダンスターンに獲得したスコアが<nobr>211000以上</nobr>の場合、使用可"
+                    "text": "댄스 턴에 획득한 스코어가 <nobr>211000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -56900,7 +57317,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ダンスターンに獲得したスコアが<nobr>211000以上</nobr>の場合、"
+                    "text": "댄스 턴에 획득한 스코어가 <nobr>211000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -56917,7 +57334,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ダンスターンに獲得したスコアが<nobr>2876000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 댄스 턴에 획득한 스코어가 <nobr>2876000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -56931,7 +57348,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ダンスターンに獲得したスコアが<nobr>2876000以上</nobr>の場合、使用可"
+                    "text": "댄스 턴에 획득한 스코어가 <nobr>2876000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -56945,7 +57362,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ダンスターンに獲得したスコアが<nobr>2876000以上</nobr>の場合、"
+                    "text": "댄스 턴에 획득한 스코어가 <nobr>2876000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -56962,7 +57379,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ダンスターンに獲得したスコアが<nobr>13470000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 댄스 턴에 획득한 스코어가 <nobr>13470000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -56976,7 +57393,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ダンスターンに獲得したスコアが<nobr>13470000以上</nobr>の場合、使用可"
+                    "text": "댄스 턴에 획득한 스코어가 <nobr>13470000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -56990,7 +57407,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ダンスターンに獲得したスコアが<nobr>13470000以上</nobr>の場合、"
+                    "text": "댄스 턴에 획득한 스코어가 <nobr>13470000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57007,7 +57424,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ダンスターンに獲得したスコアが<nobr>84645000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 댄스 턴에 획득한 스코어가 <nobr>84645000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -57021,7 +57438,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ダンスターンに獲得したスコアが<nobr>84645000以上</nobr>の場合、使用可"
+                    "text": "댄스 턴에 획득한 스코어가 <nobr>84645000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -57035,7 +57452,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ダンスターンに獲得したスコアが<nobr>84645000以上</nobr>の場合、"
+                    "text": "댄스 턴에 획득한 스코어가 <nobr>84645000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57052,7 +57469,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ダンスターンに獲得したスコアが<nobr>125485000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 댄스 턴에 획득한 스코어가 <nobr>125485000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -57066,7 +57483,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ダンスターンに獲得したスコアが<nobr>125485000以上</nobr>の場合、使用可"
+                    "text": "댄스 턴에 획득한 스코어가 <nobr>125485000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -57080,7 +57497,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ダンスターンに獲得したスコアが<nobr>125485000以上</nobr>の場合、"
+                    "text": "댄스 턴에 획득한 스코어가 <nobr>125485000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57097,7 +57514,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ビジュアルターンに獲得したスコアが<nobr>400以上</nobr>の場合、"
+                    "text": "턴 종료 시, 비주얼 턴에 획득한 스코어가 <nobr>400 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -57111,7 +57528,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ビジュアルターンに獲得したスコアが<nobr>400以上</nobr>の場合、使用可"
+                    "text": "비주얼 턴에 획득한 스코어가 <nobr>400 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -57125,7 +57542,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ビジュアルターンに獲得したスコアが<nobr>400以上</nobr>の場合、"
+                    "text": "비주얼 턴에 획득한 스코어가 <nobr>400 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57142,7 +57559,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ビジュアルターンに獲得したスコアが<nobr>4000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 비주얼 턴에 획득한 스코어가 <nobr>4000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -57156,7 +57573,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ビジュアルターンに獲得したスコアが<nobr>4000以上</nobr>の場合、使用可"
+                    "text": "비주얼 턴에 획득한 스코어가 <nobr>4000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -57170,7 +57587,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ビジュアルターンに獲得したスコアが<nobr>4000以上</nobr>の場合、"
+                    "text": "비주얼 턴에 획득한 스코어가 <nobr>4000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57187,7 +57604,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ビジュアルターンに獲得したスコアが<nobr>19000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 비주얼 턴에 획득한 스코어가 <nobr>19000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -57201,7 +57618,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ビジュアルターンに獲得したスコアが<nobr>19000以上</nobr>の場合、使用可"
+                    "text": "비주얼 턴에 획득한 스코어가 <nobr>19000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -57215,7 +57632,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ビジュアルターンに獲得したスコアが<nobr>19000以上</nobr>の場合、"
+                    "text": "비주얼 턴에 획득한 스코어가 <nobr>19000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57232,7 +57649,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ビジュアルターンに獲得したスコアが<nobr>85000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 비주얼 턴에 획득한 스코어가 <nobr>85000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -57246,7 +57663,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ビジュアルターンに獲得したスコアが<nobr>85000以上</nobr>の場合、使用可"
+                    "text": "비주얼 턴에 획득한 스코어가 <nobr>85000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -57260,7 +57677,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ビジュアルターンに獲得したスコアが<nobr>85000以上</nobr>の場合、"
+                    "text": "비주얼 턴에 획득한 스코어가 <nobr>85000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57277,7 +57694,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ビジュアルターンに獲得したスコアが<nobr>211000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 비주얼 턴에 획득한 스코어가 <nobr>211000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -57291,7 +57708,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ビジュアルターンに獲得したスコアが<nobr>211000以上</nobr>の場合、使用可"
+                    "text": "비주얼 턴에 획득한 스코어가 <nobr>211000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -57305,7 +57722,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ビジュアルターンに獲得したスコアが<nobr>211000以上</nobr>の場合、"
+                    "text": "비주얼 턴에 획득한 스코어가 <nobr>211000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57322,7 +57739,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ビジュアルターンに獲得したスコアが<nobr>2876000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 비주얼 턴에 획득한 스코어가 <nobr>2876000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -57336,7 +57753,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ビジュアルターンに獲得したスコアが<nobr>2876000以上</nobr>の場合、使用可"
+                    "text": "비주얼 턴에 획득한 스코어가 <nobr>2876000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -57350,7 +57767,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ビジュアルターンに獲得したスコアが<nobr>2876000以上</nobr>の場合、"
+                    "text": "비주얼 턴에 획득한 스코어가 <nobr>2876000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57367,7 +57784,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ビジュアルターンに獲得したスコアが<nobr>13470000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 비주얼 턴에 획득한 스코어가 <nobr>13470000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -57381,7 +57798,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ビジュアルターンに獲得したスコアが<nobr>13470000以上</nobr>の場合、使用可"
+                    "text": "비주얼 턴에 획득한 스코어가 <nobr>13470000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -57395,7 +57812,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ビジュアルターンに獲得したスコアが<nobr>13470000以上</nobr>の場合、"
+                    "text": "비주얼 턴에 획득한 스코어가 <nobr>13470000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57412,7 +57829,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ビジュアルターンに獲得したスコアが<nobr>84645000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 비주얼 턴에 획득한 스코어가 <nobr>84645000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -57426,7 +57843,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ビジュアルターンに獲得したスコアが<nobr>84645000以上</nobr>の場合、使用可"
+                    "text": "비주얼 턴에 획득한 스코어가 <nobr>84645000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -57440,7 +57857,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ビジュアルターンに獲得したスコアが<nobr>84645000以上</nobr>の場合、"
+                    "text": "비주얼 턴에 획득한 스코어가 <nobr>84645000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57457,7 +57874,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、ビジュアルターンに獲得したスコアが<nobr>125485000以上</nobr>の場合、"
+                    "text": "턴 종료 시, 비주얼 턴에 획득한 스코어가 <nobr>125485000 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -57471,7 +57888,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ビジュアルターンに獲得したスコアが<nobr>125485000以上</nobr>の場合、使用可"
+                    "text": "비주얼 턴에 획득한 스코어가 <nobr>125485000 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -57485,7 +57902,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ビジュアルターンに獲得したスコアが<nobr>125485000以上</nobr>の場合、"
+                    "text": "비주얼 턴에 획득한 스코어가 <nobr>125485000 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57502,7 +57919,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、このターン使用したスキルカードが<nobr>2枚以上</nobr>の場合、"
+                    "text": "턴 종료 시, 이번 턴에 사용한 스킬 카드가 <nobr>2장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -57516,7 +57933,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>2枚以上</nobr>の場合、使用可"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>2장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -57530,7 +57947,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>2枚以上</nobr>の場合、"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>2장 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57547,7 +57964,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、このターン使用したスキルカードが<nobr>2枚以上</nobr>の場合、"
+                    "text": "턴 종료 시, 이번 턴에 사용한 스킬 카드가 <nobr>2장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -57561,7 +57978,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>2枚以上</nobr>の場合、使用可"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>2장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -57575,7 +57992,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>2枚以上</nobr>の場合、"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>2장 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57592,7 +58009,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、このターン使用したスキルカードが<nobr>3枚以上</nobr>の場合、"
+                    "text": "턴 종료 시, 이번 턴에 사용한 스킬 카드가 <nobr>3장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -57606,7 +58023,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>3枚以上</nobr>の場合、使用可"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>3장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -57620,7 +58037,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>3枚以上</nobr>の場合、"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>3장 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57637,7 +58054,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、このターン使用したスキルカードが<nobr>4枚以上</nobr>の場合、"
+                    "text": "턴 종료 시, 이번 턴에 사용한 스킬 카드가 <nobr>4장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -57651,7 +58068,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>4枚以上</nobr>の場合、使用可"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>4장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -57665,7 +58082,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>4枚以上</nobr>の場合、"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>4장 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57682,7 +58099,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、このターン使用したスキルカードが<nobr>5枚以上</nobr>の場合、"
+                    "text": "턴 종료 시, 이번 턴에 사용한 스킬 카드가 <nobr>5장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -57696,7 +58113,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>5枚以上</nobr>の場合、使用可"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>5장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -57710,7 +58127,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>5枚以上</nobr>の場合、"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>5장 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57727,7 +58144,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、このターン使用したスキルカードが<nobr>6枚以上</nobr>の場合、"
+                    "text": "턴 종료 시, 이번 턴에 사용한 스킬 카드가 <nobr>6장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -57741,7 +58158,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>6枚以上</nobr>の場合、使用可"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>6장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -57755,7 +58172,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>6枚以上</nobr>の場合、"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>6장 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57772,7 +58189,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、このターン使用したスキルカードが<nobr>7枚以上</nobr>の場合、"
+                    "text": "턴 종료 시, 이번 턴에 사용한 스킬 카드가 <nobr>7장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -57786,7 +58203,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>7枚以上</nobr>の場合、使用可"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>7장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -57800,7 +58217,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>7枚以上</nobr>の場合、"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>7장 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57817,7 +58234,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、このターン使用したスキルカードが<nobr>3枚以上</nobr>の場合、"
+                    "text": "턴 종료 시, 이번 턴에 사용한 스킬 카드가 <nobr>3장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -57831,7 +58248,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>3枚以上</nobr>の場合、使用可"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>3장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -57845,7 +58262,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>3枚以上</nobr>の場合、"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>3장 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57862,7 +58279,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、このターン使用したスキルカードが<nobr>4枚以上</nobr>の場合、"
+                    "text": "턴 종료 시, 이번 턴에 사용한 스킬 카드가 <nobr>4장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -57876,7 +58293,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>4枚以上</nobr>の場合、使用可"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>4장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -57890,7 +58307,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>4枚以上</nobr>の場合、"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>4장 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57907,7 +58324,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、このターン使用したスキルカードが<nobr>5枚以上</nobr>の場合、"
+                    "text": "턴 종료 시, 이번 턴에 사용한 스킬 카드가 <nobr>5장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -57921,7 +58338,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>5枚以上</nobr>の場合、使用可"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>5장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -57935,7 +58352,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>5枚以上</nobr>の場合、"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>5장 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57952,7 +58369,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、このターン使用したスキルカードが<nobr>6枚以上</nobr>の場合、"
+                    "text": "턴 종료 시, 이번 턴에 사용한 스킬 카드가 <nobr>6장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -57966,7 +58383,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>6枚以上</nobr>の場合、使用可"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>6장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -57980,7 +58397,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>6枚以上</nobr>の場合、"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>6장 이상</nobr>일 때, "
                 }
             ]
         },
@@ -57997,7 +58414,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、このターン使用したスキルカードが<nobr>7枚以上</nobr>の場合、"
+                    "text": "턴 종료 시, 이번 턴에 사용한 스킬 카드가 <nobr>7장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -58011,7 +58428,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>7枚以上</nobr>の場合、使用可"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>7장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -58025,7 +58442,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>7枚以上</nobr>の場合、"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>7장 이상</nobr>일 때, "
                 }
             ]
         },
@@ -58042,7 +58459,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、このターン使用したスキルカードが<nobr>8枚以上</nobr>の場合、"
+                    "text": "턴 종료 시, 이번 턴에 사용한 스킬 카드가 <nobr>8장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -58056,7 +58473,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>8枚以上</nobr>の場合、使用可"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>8장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -58070,7 +58487,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターン使用したスキルカードが<nobr>8枚以上</nobr>の場合、"
+                    "text": "이번 턴에 사용한 스킬 카드가 <nobr>8장 이상</nobr>일 때, "
                 }
             ]
         },
@@ -58087,7 +58504,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、持続効果が<nobr>1個以上</nobr>の場合、"
+                    "text": "턴 종료 시, 지속 효과가 <nobr>1개 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -58101,7 +58518,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果が<nobr>1個以上</nobr>の場合、使用可"
+                    "text": "지속 효과가 <nobr>1개 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -58115,7 +58532,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果が<nobr>1個以上</nobr>の場合、"
+                    "text": "지속 효과가 <nobr>1개 이상</nobr>일 때, "
                 }
             ]
         },
@@ -58132,7 +58549,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、持続効果が<nobr>1個以上</nobr>の場合、"
+                    "text": "턴 종료 시, 지속 효과가 <nobr>1개 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -58146,7 +58563,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果が<nobr>1個以上</nobr>の場合、使用可"
+                    "text": "지속 효과가 <nobr>1개 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -58160,7 +58577,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果が<nobr>1個以上</nobr>の場合、"
+                    "text": "지속 효과가 <nobr>1개 이상</nobr>일 때, "
                 }
             ]
         },
@@ -58177,7 +58594,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、持続効果が<nobr>2個以上</nobr>の場合、"
+                    "text": "턴 종료 시, 지속 효과가 <nobr>2개 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -58191,7 +58608,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果が<nobr>2個以上</nobr>の場合、使用可"
+                    "text": "지속 효과가 <nobr>2개 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -58205,7 +58622,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果が<nobr>2個以上</nobr>の場合、"
+                    "text": "지속 효과가 <nobr>2개 이상</nobr>일 때, "
                 }
             ]
         },
@@ -58222,7 +58639,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、持続効果が<nobr>2個以上</nobr>の場合、"
+                    "text": "턴 종료 시, 지속 효과가 <nobr>2개 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -58236,7 +58653,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果が<nobr>2個以上</nobr>の場合、使用可"
+                    "text": "지속 효과가 <nobr>2개 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -58250,7 +58667,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果が<nobr>2個以上</nobr>の場合、"
+                    "text": "지속 효과가 <nobr>2개 이상</nobr>일 때, "
                 }
             ]
         },
@@ -58267,7 +58684,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、持続効果が<nobr>3個以上</nobr>の場合、"
+                    "text": "턴 종료 시, 지속 효과가 <nobr>3개 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -58281,7 +58698,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果が<nobr>3個以上</nobr>の場合、使用可"
+                    "text": "지속 효과가 <nobr>3개 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -58295,7 +58712,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果が<nobr>3個以上</nobr>の場合、"
+                    "text": "지속 효과가 <nobr>3개 이상</nobr>일 때, "
                 }
             ]
         },
@@ -58312,7 +58729,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、持続効果が<nobr>4個以上</nobr>の場合、"
+                    "text": "턴 종료 시, 지속 효과가 <nobr>4개 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -58326,7 +58743,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果が<nobr>4個以上</nobr>の場合、使用可"
+                    "text": "지속 효과가 <nobr>4개 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -58340,7 +58757,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果が<nobr>4個以上</nobr>の場合、"
+                    "text": "지속 효과가 <nobr>4개 이상</nobr>일 때, "
                 }
             ]
         },
@@ -58357,7 +58774,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、持続効果が<nobr>2個以上</nobr>の場合、"
+                    "text": "턴 종료 시, 지속 효과가 <nobr>2개 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -58371,7 +58788,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果が<nobr>2個以上</nobr>の場合、使用可"
+                    "text": "지속 효과가 <nobr>2개 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -58385,7 +58802,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果が<nobr>2個以上</nobr>の場合、"
+                    "text": "지속 효과가 <nobr>2개 이상</nobr>일 때, "
                 }
             ]
         },
@@ -58402,7 +58819,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、持続効果が<nobr>3個以上</nobr>の場合、"
+                    "text": "턴 종료 시, 지속 효과가 <nobr>3개 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -58416,7 +58833,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果が<nobr>3個以上</nobr>の場合、使用可"
+                    "text": "지속 효과가 <nobr>3개 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -58430,7 +58847,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果が<nobr>3個以上</nobr>の場合、"
+                    "text": "지속 효과가 <nobr>3개 이상</nobr>일 때, "
                 }
             ]
         },
@@ -58447,7 +58864,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、持続効果が<nobr>3個以上</nobr>の場合、"
+                    "text": "턴 종료 시, 지속 효과가 <nobr>3개 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -58461,7 +58878,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果が<nobr>3個以上</nobr>の場合、使用可"
+                    "text": "지속 효과가 <nobr>3개 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -58475,7 +58892,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果が<nobr>3個以上</nobr>の場合、"
+                    "text": "지속 효과가 <nobr>3개 이상</nobr>일 때, "
                 }
             ]
         },
@@ -58492,7 +58909,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、持続効果が<nobr>4個以上</nobr>の場合、"
+                    "text": "턴 종료 시, 지속 효과가 <nobr>4개 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -58506,7 +58923,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果が<nobr>4個以上</nobr>の場合、使用可"
+                    "text": "지속 효과가 <nobr>4개 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -58520,7 +58937,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果が<nobr>4個以上</nobr>の場合、"
+                    "text": "지속 효과가 <nobr>4개 이상</nobr>일 때, "
                 }
             ]
         },
@@ -58537,7 +58954,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、持続効果が<nobr>5個以上</nobr>の場合、"
+                    "text": "턴 종료 시, 지속 효과가 <nobr>5개 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -58551,7 +58968,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果が<nobr>5個以上</nobr>の場合、使用可"
+                    "text": "지속 효과가 <nobr>5개 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -58565,7 +58982,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果が<nobr>5個以上</nobr>の場合、"
+                    "text": "지속 효과가 <nobr>5개 이상</nobr>일 때, "
                 }
             ]
         },
@@ -58582,7 +58999,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、このターンに体力を消費していないの場合、"
+                    "text": "턴 종료 시, 이번 턴에 체력을 소비하지 않았을 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -58596,7 +59013,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターンに体力を消費していないの場合、使用可"
+                    "text": "이번 턴에 체력을 소비하지 않았을 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -58610,7 +59027,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "このターンに体力を消費していないの場合、"
+                    "text": "이번 턴에 체력을 소비하지 않았을 때, "
                 }
             ]
         },
@@ -58627,7 +59044,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、持続効果がない かつ3ターン目以降の場合、"
+                    "text": "턴 종료 시, 지속 효과가 없고 3턴째 이후일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -58641,7 +59058,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果がない かつ3ターン目以降の場合、使用可"
+                    "text": "지속 효과가 없고 3턴째 이후일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -58655,7 +59072,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "持続効果がない かつ3ターン目以降の場合、"
+                    "text": "지속 효과가 없고 3턴째 이후일 때, "
                 }
             ]
         },
@@ -58672,7 +59089,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを8回使用するごとに、"
+                    "text": "스킬 카드를 8회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -58717,7 +59134,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを8回使用するごとに、"
+                    "text": "스킬 카드를 8회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -58762,7 +59179,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを10回使用するごとに、"
+                    "text": "스킬 카드를 10회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -58807,7 +59224,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを15回使用するごとに、"
+                    "text": "스킬 카드를 15회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -58852,7 +59269,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを20回使用するごとに、"
+                    "text": "스킬 카드를 20회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -58897,7 +59314,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを30回使用するごとに、"
+                    "text": "스킬 카드를 30회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -58942,7 +59359,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを40回使用するごとに、"
+                    "text": "스킬 카드를 40회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -58987,7 +59404,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを10回使用するごとに、"
+                    "text": "스킬 카드를 10회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -59032,7 +59449,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを15回使用するごとに、"
+                    "text": "스킬 카드를 15회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -59077,7 +59494,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを20回使用するごとに、"
+                    "text": "스킬 카드를 20회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -59122,7 +59539,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを30回使用するごとに、"
+                    "text": "스킬 카드를 30회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -59167,7 +59584,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを40回使用するごとに、"
+                    "text": "스킬 카드를 40회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -59212,7 +59629,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを50回使用するごとに、"
+                    "text": "스킬 카드를 50회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -59257,7 +59674,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを10回使用するごとに、"
+                    "text": "스킬 카드를 10회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -59302,7 +59719,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを12回使用するごとに、"
+                    "text": "스킬 카드를 12회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -59347,7 +59764,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを18回使用するごとに、"
+                    "text": "스킬 카드를 18회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -59392,7 +59809,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを25回使用するごとに、"
+                    "text": "스킬 카드를 25회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -59437,7 +59854,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを35回使用するごとに、"
+                    "text": "스킬 카드를 35회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -59482,7 +59899,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを45回使用するごとに、"
+                    "text": "스킬 카드를 45회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -59527,7 +59944,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを12回使用するごとに、"
+                    "text": "스킬 카드를 12회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -59572,7 +59989,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを18回使用するごとに、"
+                    "text": "스킬 카드를 18회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -59617,7 +60034,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを25回使用するごとに、"
+                    "text": "스킬 카드를 25회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -59662,7 +60079,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを35回使用するごとに、"
+                    "text": "스킬 카드를 35회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -59707,7 +60124,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを45回使用するごとに、"
+                    "text": "스킬 카드를 45회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -59752,7 +60169,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを55回使用するごとに、"
+                    "text": "스킬 카드를 55회 사용할 때마다, "
                 }
             ],
             "playProduceDescriptions": [
@@ -59797,7 +60214,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、6ターン目以前 かつ"
+                    "text": "턴 종료 시, 6턴째 이전이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -59835,7 +60252,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이전이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -59873,7 +60290,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이전이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -59914,7 +60331,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、6ターン目以前 かつ"
+                    "text": "턴 종료 시, 6턴째 이전이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -59952,7 +60369,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이전이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -59990,7 +60407,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이전이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60031,7 +60448,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、6ターン目以前 かつ"
+                    "text": "턴 종료시, 6턴째 이전이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60069,7 +60486,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이전이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60107,7 +60524,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이전이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60148,7 +60565,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、6ターン目以前 かつ"
+                    "text": "턴 종료시, 6턴째 이전이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60186,7 +60603,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이전이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60224,7 +60641,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이전이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60265,7 +60682,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、6ターン目以前 かつ"
+                    "text": "턴 종료시, 6턴째 이전이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60289,7 +60706,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>45以上</nobr>の場合、"
+                    "text": "이 <nobr>45 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -60303,7 +60720,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이전이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60327,7 +60744,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>45以上</nobr>の場合、使用可"
+                    "text": "이 <nobr>45 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -60341,7 +60758,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이전이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60365,7 +60782,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>45以上</nobr>の場合、"
+                    "text": "이 <nobr>45 이상</nobr>일 때, "
                 }
             ]
         },
@@ -60382,7 +60799,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、6ターン目以前 かつ"
+                    "text": "턴 종료시, 6턴째 이전이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60420,7 +60837,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이전이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60458,7 +60875,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이전이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60499,7 +60916,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、6ターン目以前 かつ"
+                    "text": "턴 종료시, 6턴째 이전이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60523,7 +60940,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>120以上</nobr>の場合、"
+                    "text": "이 <nobr>120 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -60537,7 +60954,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이전이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60561,7 +60978,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>120以上</nobr>の場合、使用可"
+                    "text": "이 <nobr>120 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -60575,7 +60992,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이전이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60599,7 +61016,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>120以上</nobr>の場合、"
+                    "text": "이 <nobr>120 이상</nobr>일 때, "
                 }
             ]
         },
@@ -60616,7 +61033,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、6ターン目以前 かつ"
+                    "text": "턴 종료시, 6턴째 이내이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60654,7 +61071,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이내이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60692,7 +61109,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이내이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60733,7 +61150,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、6ターン目以前 かつ"
+                    "text": "턴 종료시, 6턴째 이내이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60757,7 +61174,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>5ターン以上</nobr> かつ"
+                    "text": "가 <nobr>5턴 이상</nobr>이며 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60795,7 +61212,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이내이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60819,7 +61236,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>5ターン以上</nobr> かつ"
+                    "text": "가 <nobr>5턴 이상</nobr>이며 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60857,7 +61274,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이내이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60881,7 +61298,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>5ターン以上</nobr> かつ"
+                    "text": "가 <nobr>5턴 이상</nobr>이며 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60922,7 +61339,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、6ターン目以前 かつ"
+                    "text": "턴 종료시, 6턴째 이내이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60946,7 +61363,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>10ターン以上</nobr> かつ"
+                    "text": "가 <nobr>10턴 이상</nobr>이며 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -60984,7 +61401,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이내이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -61008,7 +61425,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>10ターン以上</nobr> かつ"
+                    "text": "가 <nobr>10턴 이상</nobr>이며 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -61046,7 +61463,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이내이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -61070,7 +61487,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>10ターン以上</nobr> かつ"
+                    "text": "가 <nobr>10턴 이상</nobr>이며 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -61111,7 +61528,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、6ターン目以前 かつ"
+                    "text": "턴 종료시, 6턴째 이내이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -61135,7 +61552,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>15ターン以上</nobr> かつ"
+                    "text": "가 <nobr>15턴 이상</nobr>이며 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -61159,7 +61576,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>45以上</nobr>の場合、"
+                    "text": "이 <nobr>45 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -61173,7 +61590,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이내이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -61197,7 +61614,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>15ターン以上</nobr> かつ"
+                    "text": "가 <nobr>15턴 이상</nobr>이며 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -61221,7 +61638,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>45以上</nobr>の場合、使用可"
+                    "text": "이 <nobr>45 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -61235,7 +61652,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이내이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -61259,7 +61676,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>15ターン以上</nobr> かつ"
+                    "text": "가 <nobr>15턴 이상</nobr>이며 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -61283,7 +61700,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>45以上</nobr>の場合、"
+                    "text": "이 <nobr>45 이상</nobr>일 때, "
                 }
             ]
         },
@@ -61300,7 +61717,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、6ターン目以前 かつ"
+                    "text": "턴 종료시, 6턴째 이내이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -61324,7 +61741,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>30ターン以上</nobr> かつ"
+                    "text": "가 <nobr>30턴 이상</nobr>이며 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -61362,7 +61779,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이내이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -61386,7 +61803,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>30ターン以上</nobr> かつ"
+                    "text": "가 <nobr>30턴 이상</nobr>이며 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -61424,7 +61841,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이내이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -61448,7 +61865,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>30ターン以上</nobr> かつ"
+                    "text": "가 <nobr>30턴 이상</nobr>이며 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -61489,7 +61906,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、6ターン目以前 かつ"
+                    "text": "턴 종료시, 6턴째 이내이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -61513,7 +61930,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>45ターン以上</nobr> かつ"
+                    "text": "가 <nobr>45턴 이상</nobr>이며 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -61537,7 +61954,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>120以上</nobr>の場合、"
+                    "text": "이 <nobr>120 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -61551,7 +61968,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이내이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -61575,7 +61992,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>45ターン以上</nobr> かつ"
+                    "text": "가 <nobr>45턴 이상</nobr>이며 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -61599,7 +62016,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>120以上</nobr>の場合、使用可"
+                    "text": "이 <nobr>120 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -61613,7 +62030,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "6ターン目以前 かつ"
+                    "text": "6턴째 이내이고 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -61637,7 +62054,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>45ターン以上</nobr> かつ"
+                    "text": "가 <nobr>45턴 이상</nobr>이며 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -61661,7 +62078,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>120以上</nobr>の場合、"
+                    "text": "이 <nobr>120 이상</nobr>일 때, "
                 }
             ]
         },
@@ -61678,7 +62095,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、除外にある"
+                    "text": "턴 종료 시, 제외에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -61690,7 +62107,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -61702,7 +62119,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>3장 이상</nobr>일 때, "
+                    "text": "가 <nobr>3장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -61728,7 +62145,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -61740,7 +62157,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>3장 이상</nobr>일 때, 사용 가능"
+                    "text": "가 <nobr>3장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -61766,7 +62183,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -61778,7 +62195,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>3장 이상</nobr>일 때, "
+                    "text": "가 <nobr>3장 이상</nobr>일 때, "
                 }
             ]
         },
@@ -61795,7 +62212,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、除外にある"
+                    "text": "턴 종료 시, 제외에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -61807,7 +62224,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -61819,7 +62236,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>7장 이상</nobr>일 때, "
+                    "text": "가 <nobr>7장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -61845,7 +62262,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -61857,7 +62274,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>7장 이상</nobr>일 때, 사용 가능"
+                    "text": "가 <nobr>7장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -61883,7 +62300,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -61895,7 +62312,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>7장 이상</nobr>일 때, "
+                    "text": "가 <nobr>7장 이상</nobr>일 때, "
                 }
             ]
         },
@@ -61912,7 +62329,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、除外にある"
+                    "text": "턴 종료 시, 제외에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -61924,7 +62341,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -61936,7 +62353,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>10枚以上</nobr>の場合、"
+                    "text": "가 <nobr>10장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -61962,7 +62379,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -61974,7 +62391,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>10枚以上</nobr>の場合、使用可"
+                    "text": "가 <nobr>10장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -62000,7 +62417,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -62012,7 +62429,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>10枚以上</nobr>の場合、"
+                    "text": "가 <nobr>10장 이상</nobr>일 때, "
                 }
             ]
         },
@@ -62029,7 +62446,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、除外にある"
+                    "text": "턴 종료 시, 제외에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -62041,7 +62458,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -62053,7 +62470,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>15枚以上</nobr>の場合、"
+                    "text": "가 <nobr>15장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -62079,7 +62496,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -62091,7 +62508,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>15枚以上</nobr>の場合、使用可"
+                    "text": "가 <nobr>15장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -62117,7 +62534,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -62129,7 +62546,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>15枚以上</nobr>の場合、"
+                    "text": "가 <nobr>15장 이상</nobr>일 때, "
                 }
             ]
         },
@@ -62146,7 +62563,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、除外にある"
+                    "text": "턴 종료 시, 제외에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -62158,7 +62575,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -62170,7 +62587,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>7장 이상</nobr>일 때, "
+                    "text": "가 <nobr>7장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -62196,7 +62613,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -62208,7 +62625,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>7장 이상</nobr>일 때, 사용 가능"
+                    "text": "가 <nobr>7장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -62234,7 +62651,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -62246,7 +62663,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>7장 이상</nobr>일 때, "
+                    "text": "가 <nobr>7장 이상</nobr>일 때, "
                 }
             ]
         },
@@ -62263,7 +62680,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、除外にある"
+                    "text": "턴 종료 시, 제외에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -62275,7 +62692,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -62287,7 +62704,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>10枚以上</nobr>の場合、"
+                    "text": "가 <nobr>10장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -62313,7 +62730,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -62325,7 +62742,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>10枚以上</nobr>の場合、使用可"
+                    "text": "가 <nobr>10장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -62351,7 +62768,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -62363,7 +62780,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>10枚以上</nobr>の場合、"
+                    "text": "가 <nobr>10장 이상</nobr>일 때, "
                 }
             ]
         },
@@ -62380,7 +62797,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、除外にある"
+                    "text": "턴 종료시, 제외에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -62392,7 +62809,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -62404,7 +62821,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>15枚以上</nobr>の場合、"
+                    "text": "<nobr>15장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -62430,7 +62847,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -62442,7 +62859,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>15枚以上</nobr>の場合、使用可"
+                    "text": "<nobr>15장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -62468,7 +62885,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -62480,7 +62897,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>15枚以上</nobr>の場合、"
+                    "text": "<nobr>15장 이상</nobr>일 때, "
                 }
             ]
         },
@@ -62497,7 +62914,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、除外にある"
+                    "text": "턴 종료시, 제외에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -62509,7 +62926,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -62521,7 +62938,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>20枚以上</nobr>の場合、"
+                    "text": "<nobr>20장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -62547,7 +62964,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -62559,7 +62976,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>20枚以上</nobr>の場合、使用可"
+                    "text": "<nobr>20장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -62585,7 +63002,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -62597,7 +63014,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>20枚以上</nobr>の場合、"
+                    "text": "<nobr>20장 이상</nobr>일 때, "
                 }
             ]
         },
